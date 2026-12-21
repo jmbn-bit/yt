@@ -16,7 +16,7 @@ jobs:
       - name: Checkout Private Repo
         uses: actions/checkout@v4
         with:
-          repository: 'tempforjmf-creator/yt'
+          repository: 'jmbn-bit/yt-priv'
           token: ${{ secrets.PRIVATE_REPO_TOKEN }}
           path: 'src'
 
